@@ -4,7 +4,7 @@ Interactive web app for plane-stress transformation, Mohr's circle,
 rotated stress element, and strain-rosette analysis (rectangular & delta).
 
 ## Live Demo
-https://KolKemboi.github.io/rosettes/
+https://kolkemboi.github.io/rosettes/
 
 ## Features
 1. **2D Stress Analysis** — principal stresses & directions, max in-plane
