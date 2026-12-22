@@ -58,10 +58,5 @@ avg = (εx+εy)/2,  Rε = ½√[(εx−εy)² + γxy²]
 ## Validation
 See `VALIDATION.md` and the **Validation** tab in the app.
 
-## Deployment
-1. Push repo to GitHub.
-2. Settings → Pages → Branch: `main` / root.
-3. App is served at `https://<user>.github.io/<repo>/`.
-
 ## License
 MIT.
